@@ -1,0 +1,24 @@
+{
+  "name": "zisha-designer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "selftest": "esbuild tests/selftest.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/selftest.mjs && node node_modules/.cache/selftest.mjs",
+    "smoke": "esbuild tests/smoke.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/smoke.mjs && node node_modules/.cache/smoke.mjs"
+  },
+  "dependencies": {
+    "three": "0.172.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/three": "0.172.0",
+    "esbuild": "^0.24.0",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11"
+  }
+}
